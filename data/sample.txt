@@ -1,0 +1,5 @@
+Acme Platform Runbook
+- checkout-api CrashLoopBackOff means exit code 1, check entrypoint
+- payment-worker OOMKilled means increase memory limit
+- analytics-engine FailedScheduling means insufficient CPU
+- invoice-service ErrImagePull means check registry DNS and imagePullSecret

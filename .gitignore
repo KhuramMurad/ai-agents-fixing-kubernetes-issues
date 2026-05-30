@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.venv/
+.commandcode/
+.qdrant_storage/
+*.pem
+*.key
+*.p12
+*.pfx
+kubeconfig
+*.kubeconfig
